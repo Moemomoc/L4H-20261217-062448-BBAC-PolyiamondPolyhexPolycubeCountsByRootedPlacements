@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "polyiamonds",
+      "id": "triangles",
+      "lean_fragment": "{(1,0,0),(1,1,0)}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "polyhexes",
+      "id": "hexagons",
+      "lean_fragment": "(x+1,y-1,z)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "polycubes",
+      "id": "cubes",
+      "lean_fragment": "(x+1,y,z)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "edge-to-edge",
+      "id": "edge",
+      "lean_fragment": "y ∈ adj37 g x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "face-to-face",
+      "id": "face",
+      "lean_fragment": "s ∈ animals37 g k ↔",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "problems",
+      "id": "classes",
+      "lean_fragment": "C.card = number37 g m k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
+  "reading": {
+    "en": {
+      "contribution": "A common finite recurrence treats three tilings while keeping the two triangle orientations separate under translation.",
+      "credit": "TOPP names the three families together with polyabolos. Here the three square-lattice conventions are applied separately to each family.",
+      "motivation": "One triangular root misses the opposite orientation already at order one.",
+      "statement": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention.",
+      "title": "Counting polyiamonds, polyhexes and polycubes by rooted placements"
+    },
+    "zh": {
+      "contribution": "同一个有限递推适用于三种铺砌，并在平移分类时区分两种三角形朝向。",
+      "credit": "TOPP 在相关问题中列出这三类和直角三角片。这里把方格题的三种等价约定分别用于每一类。",
+      "motivation": "只取一个三角形起点会在一阶就遗漏另一种朝向。",
+      "statement": "从一个起点单元开始，每次加入一个未占用的相邻单元，重复 $k$ 次。对每个结果，收集所有含起点的允许变换像。证明恰好生成全部含起点的 $n$ 元连通图形，有限摆放程序恰好给出上述变换像，且不同变换像集合的数目给出每种铺砌与约定下的类数。",
+      "title": "用指定起点的摆放集计算三角格、六角格与立方格图形"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-062448-BBAC-PolyiamondPolyhexPolycubeCountsByRootedPlacements",
+  "review_scope": {
+    "boundary_cases": "At order one translations leave two triangle types and one type in each other lattice. Proper rotations identify both triangles.",
+    "correspondence": {
+      "conclusion": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention.",
+      "correspondence": "Planar translations have sum zero. Permutations and simultaneous sign reversal give the twelve planar symmetries, with even permutations giving the six rotations. For triangles reversal is lifted by replacing each coordinate x by 1 minus x to exchange levels. Cubes use signed permutations, with determinant one for proper rotations. These exhaust the symmetries by their actions on neighbor directions. They preserve the translation group, so rooted images coincide exactly for equivalent shapes.",
+      "definitions": "Project integer triples orthogonally onto the plane of sum zero. Triples of sum one and two give the honeycomb of triangle centers. Adding a unit coordinate from level one or subtracting one from level two gives exactly the three adjacent centers. Sum-zero triples give the triangular lattice of hexagon centers with steps given by differences of coordinate units. Cubes use all triples and unit steps.",
+      "hypotheses": "Take $n=k+1$ cells in the regular triangular, regular hexagonal or cubic tiling. Require connectivity across full sides in the plane and full faces in space. Allow holes. Use translations, then translations with proper rotations, then all lattice isometries as three separate conventions. Start with a cell at the origin for hexagons and cubes and one root of each orientation for triangles.",
+      "reviewer": "site-review-mEoPGRoaDS3KkQfhD9APLTJyWgWBGKgLGHbIDBxHIck",
+      "scope": "Each allowed image containing a root is found by moving some transformed cell to that root. Conversely each recorded move is allowed. Each shape can be translated to contain a root, and its rooted images form one code. The geometric interpretation is given here. Lean uses the explicit index actions and rooted sets.",
+      "source_statement": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention."
+    },
+    "dependencies": "Finite sets of integer triples, finite index types, signed permutations and set images.",
+    "domains": "Positive finite shapes in three standard tilings. The two indices run over tilings and conventions in the stated order.",
+    "nonvacuity": "A strip of adjacent cells, alternating orientations on the triangular tiling, exists at every order.",
+    "preparer": "site-publication-1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
+    "reviewer": "site-review-mEoPGRoaDS3KkQfhD9APLTJyWgWBGKgLGHbIDBxHIck",
+    "source_sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309",
+    "target_digest": "6a524d675dbe862dc1ab953748742adff36092f74bc1509e526d350f7f7cabca"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "The Open Problems Project editors"
+    ],
+    "locator": "Problem 37, Related Open Problems, polyiamonds, polyhexes and polycubes",
+    "path": "README.md",
+    "prior_credit": "TOPP names the three families together with polyabolos. Here the three square-lattice conventions are applied separately to each family.",
+    "revision": "1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
+    "sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309"
+  },
+  "source_digest": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309",
+  "sources": {
+    "README.md": {
+      "sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Union\nimport Mathlib.Data.Finset.Card\nimport Mathlib.Data.Fintype.Prod\nimport Mathlib.Data.Fintype.Fin\n\nabbrev Pos37 := ℤ × ℤ × ℤ\nabbrev Animal37 := Finset Pos37\nabbrev Axis37 := Fin 6 × Bool × Bool × Bool\n\ndef level37 (v : Pos37) := v.1 + v.2.1 + v.2.2\n\ndef roots37 (g : Fin 3) : Animal37 :=\n  if g = 0 then {(1,0,0),(1,1,0)} else {(0,0,0)}\n\ndef adj37 (g : Fin 3) (v : Pos37) : Animal37 :=\n  let (x,y,z) := v\n  if g = 0 then\n    let d : ℤ := if level37 v = 1 then 1 else -1\n    {(x+d,y,z),(x,y+d,z),(x,y,z+d)}\n  else if g = 1 then\n    {(x+1,y-1,z),(x-1,y+1,z),(x+1,y,z-1),(x-1,y,z+1),(x,y+1,z-1),(x,y-1,z+1)}\n  else {(x+1,y,z),(x-1,y,z),(x,y+1,z),(x,y-1,z),(x,y,z+1),(x,y,z-1)}\n\ndef conn37 (g : Fin 3) (r : Pos37) (s : Animal37) : Prop :=\n  r ∈ s ∧ ∀ u : Animal37, r ∈ u → (∃ z ∈ s, z ∉ u) →\n    ∃ x ∈ s, x ∈ u ∧ ∃ y ∈ s, y ∉ u ∧ y ∈ adj37 g x\n\ndef addCell37 (g : Fin 3) (s : Animal37) : Finset Animal37 :=\n  ((s.biUnion (adj37 g)).filter fun t => t ∉ s).image (fun t => insert t s)\n\ndef animals37 (g : Fin 3) : ℕ → Finset Animal37\n  | 0 => (roots37 g).image fun r => {r}\n  | k+1 => (animals37 g k).biUnion (addCell37 g)\n\ndef axes37 (g m : Fin 3) : Finset Axis37 :=\n  Finset.univ.filter fun a =>\n    let (i,b,c,d) := a\n    let planar := b == c && c == d\n    let direct := if g = 2 then ((i.val < 3 : Bool) == (b == (c != d))) else decide (i.val < 3)\n    (g = 2 ∨ planar = true) ∧\n      (if m = 0 then a = (0,false,false,false) else m = 2 ∨ direct = true)\n\ndef sign37 (g : Fin 3) (b : Bool) (x : ℤ) :=\n  if b then (if g = 0 then 1 else 0) - x else x\n\ndef view37 (g : Fin 3) (a : Axis37) (p : Pos37) : Pos37 :=\n  let (i,b,c,d) := a\n  let (x,y,z) := p\n  let q := match i.val with\n    | 0 => (x,y,z)\n    | 1 => (y,z,x)\n    | 2 => (z,x,y)\n    | 3 => (y,x,z)\n    | 4 => (x,z,y)\n    | _ => (z,y,x)\n  (sign37 g b q.1,sign37 g c q.2.1,sign37 g d q.2.2)\n\ndef shift37 (d v : Pos37) : Pos37 := (v.1+d.1,v.2.1+d.2.1,v.2.2+d.2.2)\ndef diff37 (r p : Pos37) : Pos37 := (r.1-p.1,r.2.1-p.2.1,r.2.2-p.2.2)\n\ndef allowed37 (g : Fin 3) (d : Pos37) : Bool := g == 2 || level37 d == 0\n\ndef placements37 (g m : Fin 3) (s : Animal37) : Finset Animal37 :=\n  (axes37 g m).biUnion fun a =>\n    let u := s.image (view37 g a)\n    u.biUnion fun p =>\n      ((roots37 g).filter fun r => allowed37 g (diff37 r p)).image\n        fun r => u.image (shift37 (diff37 r p))\n\ndef same37 (g m : Fin 3) (s t : Animal37) : Prop :=\n  (∃ r ∈ roots37 g, r ∈ t) ∧ ∃ a ∈ axes37 g m, ∃ d, allowed37 g d ∧\n    (s.image (view37 g a)).image (shift37 d) = t\n\ndef number37 (g m : Fin 3) (k : ℕ) :=\n  ((animals37 g k).image (placements37 g m)).card\n\ndef wishpool_target_prop : Prop :=\n  ∀ (g m : Fin 3) (k : ℕ),\n    (∀ s, s ∈ animals37 g k ↔ s.card = k+1 ∧ ∃ r ∈ roots37 g, conn37 g r s) ∧\n    (∀ s t, t ∈ placements37 g m s ↔ same37 g m s t) ∧\n    ∃ C : Finset (Finset Animal37), C.card = number37 g m k ∧\n      ∀ c, c ∈ C ↔ ∃ s : Animal37, s.card = k+1 ∧ (∃ r ∈ roots37 g, conn37 g r s) ∧\n        ∀ t, t ∈ c ↔ same37 g m s t",
+    "state": "preparing",
+    "target_digest": "6a524d675dbe862dc1ab953748742adff36092f74bc1509e526d350f7f7cabca"
+  },
+  "target_id": "proposition"
+}

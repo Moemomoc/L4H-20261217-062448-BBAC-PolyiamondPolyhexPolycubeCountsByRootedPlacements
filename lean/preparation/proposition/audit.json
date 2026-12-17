@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A zero-sum translation cannot identify the two singleton levels.",
+      "clause": "triangles",
+      "conclusion": "The construction reaches both orientations through their three full side neighbors.",
+      "definitions": "The coordinate sum alternates between one and two by changing a single coordinate.",
+      "dependencies": "Joint coordinate complementation interchanges levels and realizes the missing planar turns.",
+      "hypotheses": "Planar displacements have zero coordinate sum. Cube displacements are arbitrary integer triples. The cut condition uses only the selected adjacency.",
+      "nonvacuity": "There are two rooted singleton orientations in the triangular model and one in each other model. Each admits extensions to arbitrary sizes.",
+      "quantifiers": "Both type selectors range over three values independently. For each step count every finite shape and every potential image enter the relevant equivalences.",
+      "scope_and_credit": "The related section specifies the families and incidence. The proposed conventions are explicit. The four sequence references corroborate examples and do not establish the whole joint algorithm.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order two there are three translation orientations and one free class.",
+      "clause": "hexagons",
+      "conclusion": "Rooted growth stays on the plane of coordinate sum zero.",
+      "definitions": "Changing one coordinate up and another down gives the six axial neighbors.",
+      "dependencies": "Permutations with a simultaneous sign choice preserve this six-direction set.",
+      "hypotheses": "Planar displacements have zero coordinate sum. Cube displacements are arbitrary integer triples. The cut condition uses only the selected adjacency.",
+      "nonvacuity": "There are two rooted singleton orientations in the triangular model and one in each other model. Each admits extensions to arbitrary sizes.",
+      "quantifiers": "Both type selectors range over three values independently. For each step count every finite shape and every potential image enter the relevant equivalences.",
+      "scope_and_credit": "The related section specifies the families and incidence. The proposed conventions are explicit. The four sequence references corroborate examples and do not establish the whole joint algorithm.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order four the proper count eight differs from the free count seven.",
+      "clause": "cubes",
+      "conclusion": "The signed permutations include all proper rotations and optionally reflections.",
+      "definitions": "The six axial unit shifts give exactly the cells with a full common face.",
+      "dependencies": "The parity of the permutation must equal the parity of the sign changes for positive determinant.",
+      "hypotheses": "Planar displacements have zero coordinate sum. Cube displacements are arbitrary integer triples. The cut condition uses only the selected adjacency.",
+      "nonvacuity": "There are two rooted singleton orientations in the triangular model and one in each other model. Each admits extensions to arbitrary sizes.",
+      "quantifiers": "Both type selectors range over three values independently. For each step count every finite shape and every potential image enter the relevant equivalences.",
+      "scope_and_credit": "The related section specifies the families and incidence. The proposed conventions are explicit. The four sequence references corroborate examples and do not establish the whole joint algorithm.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Contact at a vertex alone supplies no allowed step.",
+      "clause": "edge",
+      "conclusion": "Every generated planar shape is connected and every connected rooted shape can grow by successive insertions.",
+      "definitions": "The crossing adjacency in each planar cut comes from the selected cell graph.",
+      "dependencies": "A spanning tree can be ordered starting from a chosen root and placing parents before children.",
+      "hypotheses": "Planar displacements have zero coordinate sum. Cube displacements are arbitrary integer triples. The cut condition uses only the selected adjacency.",
+      "nonvacuity": "There are two rooted singleton orientations in the triangular model and one in each other model. Each admits extensions to arbitrary sizes.",
+      "quantifiers": "Both type selectors range over three values independently. For each step count every finite shape and every potential image enter the relevant equivalences.",
+      "scope_and_credit": "The related section specifies the families and incidence. The proposed conventions are explicit. The four sequence references corroborate examples and do not establish the whole joint algorithm.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A displacement along two axes cannot connect a two-cube shape.",
+      "clause": "face",
+      "conclusion": "Face-connected shapes of the specified size are exactly the rooted outputs.",
+      "definitions": "In the cube case a crossing edge of the graph joins cells differing by one axial unit.",
+      "dependencies": "Every proper nonempty rooted subset has an outgoing graph edge precisely when the rooted graph is connected.",
+      "hypotheses": "Planar displacements have zero coordinate sum. Cube displacements are arbitrary integer triples. The cut condition uses only the selected adjacency.",
+      "nonvacuity": "There are two rooted singleton orientations in the triangular model and one in each other model. Each admits extensions to arbitrary sizes.",
+      "quantifiers": "Both type selectors range over three values independently. For each step count every finite shape and every potential image enter the relevant equivalences.",
+      "scope_and_credit": "The related section specifies the families and incidence. The proposed conventions are explicit. The four sequence references corroborate examples and do not establish the whole joint algorithm.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two triangle seeds have equal codes once rotations are allowed.",
+      "clause": "classes",
+      "conclusion": "The finite image sets index the classes and their number is fixed by the recursion.",
+      "definitions": "Every allowed image is shifted to place an occupied cell at one of the permitted roots.",
+      "dependencies": "A shift placing a given cell at a given root is unique. Allowed transformations form groups, so meeting image sets agree.",
+      "hypotheses": "Planar displacements have zero coordinate sum. Cube displacements are arbitrary integer triples. The cut condition uses only the selected adjacency.",
+      "nonvacuity": "There are two rooted singleton orientations in the triangular model and one in each other model. Each admits extensions to arbitrary sizes.",
+      "quantifiers": "Both type selectors range over three values independently. For each step count every finite shape and every potential image enter the relevant equivalences.",
+      "scope_and_credit": "The related section specifies the families and incidence. The proposed conventions are explicit. The four sequence references corroborate examples and do not establish the whole joint algorithm.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c9d6097b8722cfb7b78b5b13403a6ddb00d1b3bddcaad226d118a72d39240afc",
+  "repository": "lean4human/L4H-20261217-062448-BBAC-PolyiamondPolyhexPolycubeCountsByRootedPlacements",
+  "reviewer_operation": "site-review-mEoPGRoaDS3KkQfhD9APLTJyWgWBGKgLGHbIDBxHIck",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The goal covers every tiling, each of three equivalence choices and every positive size. It requires rooted reachability, an exact equivalence between generated placements and allowed root-containing images, and a cardinality statement about the resulting codes.",
+  "source_digest": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309",
+  "target_id": "proposition"
+}
