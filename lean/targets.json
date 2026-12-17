@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "6a524d675dbe862dc1ab953748742adff36092f74bc1509e526d350f7f7cabca",
-      "source": {
-        "revision": "1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
-        "path": "README.md",
-        "sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309",
-        "authors": [
-          "The Open Problems Project editors"
-        ],
-        "locator": "Problem 37, Related Open Problems, polyiamonds, polyhexes and polycubes",
-        "prior_credit": "TOPP names the three families together with polyabolos. Here the three square-lattice conventions are applied separately to each family."
-      },
       "reading": {
         "en": {
           "statement": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention.",
@@ -35,7 +23,43 @@
           "title": "用指定起点的摆放集计算三角格、六角格与立方格图形",
           "value": "同一个有限递推适用于三种铺砌，并在平移分类时区分两种三角形朝向。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At order one translations leave two triangle types and one type in each other lattice. Proper rotations identify both triangles.",
+        "correspondence": {
+          "conclusion": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention.",
+          "correspondence": "Planar translations have sum zero. Permutations and simultaneous sign reversal give the twelve planar symmetries, with even permutations giving the six rotations. For triangles reversal is lifted by replacing each coordinate x by 1 minus x to exchange levels. Cubes use signed permutations, with determinant one for proper rotations. These exhaust the symmetries by their actions on neighbor directions. They preserve the translation group, so rooted images coincide exactly for equivalent shapes.",
+          "definitions": "Project integer triples orthogonally onto the plane of sum zero. Triples of sum one and two give the honeycomb of triangle centers. Adding a unit coordinate from level one or subtracting one from level two gives exactly the three adjacent centers. Sum-zero triples give the triangular lattice of hexagon centers with steps given by differences of coordinate units. Cubes use all triples and unit steps.",
+          "hypotheses": "Take $n=k+1$ cells in the regular triangular, regular hexagonal or cubic tiling. Require connectivity across full sides in the plane and full faces in space. Allow holes. Use translations, then translations with proper rotations, then all lattice isometries as three separate conventions. Start with a cell at the origin for hexagons and cubes and one root of each orientation for triangles.",
+          "reviewer": "site-review-mEoPGRoaDS3KkQfhD9APLTJyWgWBGKgLGHbIDBxHIck",
+          "scope": "Each allowed image containing a root is found by moving some transformed cell to that root. Conversely each recorded move is allowed. Each shape can be translated to contain a root, and its rooted images form one code. The geometric interpretation is given here. Lean uses the explicit index actions and rooted sets.",
+          "source_statement": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention."
+        },
+        "dependencies": "Finite sets of integer triples, finite index types, signed permutations and set images.",
+        "domains": "Positive finite shapes in three standard tilings. The two indices run over tilings and conventions in the stated order.",
+        "evidence": {
+          "audit_sha256": "9c0950fad3c83d94b90360629e097b2021803212bdff1e02080d7d890510668b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c9d6097b8722cfb7b78b5b13403a6ddb00d1b3bddcaad226d118a72d39240afc"
+        },
+        "nonvacuity": "A strip of adjacent cells, alternating orientations on the triangular tiling, exists at every order.",
+        "preparer": "site-publication-1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
+        "reviewer": "site-review-mEoPGRoaDS3KkQfhD9APLTJyWgWBGKgLGHbIDBxHIck",
+        "source_sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309",
+        "target_digest": "6a524d675dbe862dc1ab953748742adff36092f74bc1509e526d350f7f7cabca"
+      },
+      "source": {
+        "authors": [
+          "The Open Problems Project editors"
+        ],
+        "locator": "Problem 37, Related Open Problems, polyiamonds, polyhexes and polycubes",
+        "path": "README.md",
+        "prior_credit": "TOPP names the three families together with polyabolos. Here the three square-lattice conventions are applied separately to each family.",
+        "revision": "1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
+        "sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309"
+      },
+      "state": "ready",
+      "target_digest": "6a524d675dbe862dc1ab953748742adff36092f74bc1509e526d350f7f7cabca"
     }
   }
 }
