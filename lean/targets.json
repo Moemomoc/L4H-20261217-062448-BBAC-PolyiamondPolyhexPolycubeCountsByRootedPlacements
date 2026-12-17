@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-062448-BBAC-PolyiamondPolyhexPolycubeCountsByRootedPlacements",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6a524d675dbe862dc1ab953748742adff36092f74bc1509e526d350f7f7cabca",
+      "source": {
+        "revision": "1e8e9ae49daa2b89fb0ef7af02931ad9deb63ba0",
+        "path": "README.md",
+        "sha256": "81650442334ed2dcd3d10f03be4ca55e8cd042f727047fa7b2589418074e5309",
+        "authors": [
+          "The Open Problems Project editors"
+        ],
+        "locator": "Problem 37, Related Open Problems, polyiamonds, polyhexes and polycubes",
+        "prior_credit": "TOPP names the three families together with polyabolos. Here the three square-lattice conventions are applied separately to each family."
+      },
+      "reading": {
+        "en": {
+          "statement": "Extend a rooted cell $k$ times by adding an unoccupied neighbor. For each output form the set of all its allowed images containing a root. Prove that the outputs are exactly the rooted connected shapes of size $n$, that the finite placement procedure gives exactly those images, and that the number of distinct image sets counts the classes for each tiling and convention.",
+          "title": "Counting polyiamonds, polyhexes and polycubes by rooted placements",
+          "value": "A common finite recurrence treats three tilings while keeping the two triangle orientations separate under translation."
+        },
+        "zh": {
+          "statement": "从一个起点单元开始，每次加入一个未占用的相邻单元，重复 $k$ 次。对每个结果，收集所有含起点的允许变换像。证明恰好生成全部含起点的 $n$ 元连通图形，有限摆放程序恰好给出上述变换像，且不同变换像集合的数目给出每种铺砌与约定下的类数。",
+          "title": "用指定起点的摆放集计算三角格、六角格与立方格图形",
+          "value": "同一个有限递推适用于三种铺砌，并在平移分类时区分两种三角形朝向。"
+        }
+      }
+    }
+  }
 }
